@@ -1,0 +1,9 @@
+
+{
+  "name": "venezuela-inte-estrategica-sgo-app",
+  "description": "Sistema de Gestión y Organización. Inteligencia Estratégica Nacional v1.0.0",
+  "version": "1.0.0",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}

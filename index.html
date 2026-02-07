@@ -1,0 +1,76 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VENEZUELA INTE-ESTRATÉGICA SGO | v1.0.0</title>
+    <meta name="description" content="Sistema de Inteligencia Estratégica y Gestión Organizacional. Herramienta de mando nacional.">
+    <!-- Open Graph for Social Sharing -->
+    <meta property="og:title" content="VENEZUELA INTE-ESTRATÉGICA SGO">
+    <meta property="og:description" content="Plataforma de análisis doctrinal y estructuración táctica.">
+    <meta property="og:type" content="website">
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&family=Inter:wght@400;500;600;700;900&display=swap" rel="stylesheet">
+    <style>
+        body { 
+          background-color: #000; 
+          margin: 0; 
+          color: #fff; 
+          font-family: 'Inter', sans-serif;
+          overflow: hidden;
+        }
+        #root { height: 100vh; width: 100vw; }
+        
+        /* Custom scrollbar */
+        ::-webkit-scrollbar { width: 6px; }
+        ::-webkit-scrollbar-track { background: #000; }
+        ::-webkit-scrollbar-thumb { background: #1a1a1a; border-radius: 10px; }
+        ::-webkit-scrollbar-thumb:hover { background: #2563eb; }
+
+        .animate-fadeIn {
+          animation: fadeIn 0.8s ease-out forwards;
+        }
+        @keyframes fadeIn {
+          from { opacity: 0; transform: translateY(10px); }
+          to { opacity: 1; transform: translateY(0); }
+        }
+        
+        .scanline {
+          width: 100%;
+          height: 2px;
+          background: rgba(37, 99, 235, 0.1);
+          position: absolute;
+          z-index: 100;
+          top: 0;
+          left: 0;
+          pointer-events: none;
+          animation: scan 8s linear infinite;
+        }
+        @keyframes scan {
+          from { top: 0; }
+          to { top: 100%; }
+        }
+    </style>
+    <script type="importmap">
+    {
+      "imports": {
+        "react-dom/": "https://esm.sh/react-dom@^19.2.3/",
+        "react/": "https://esm.sh/react@^19.2.3/",
+        "react": "https://esm.sh/react@^19.2.3",
+        "@google/genai": "https://esm.sh/@google/genai@^1.35.0",
+        "lucide-react": "https://esm.sh/lucide-react@^0.562.0",
+        "d3": "https://esm.sh/d3@^7.9.0"
+      }
+    }
+    </script>
+<link rel="stylesheet" href="/index.css">
+</head>
+<body>
+    <div class="scanline"></div>
+    <div id="root"></div>
+    <script type="module" src="./index.tsx"></script>
+<script type="module" src="/index.tsx"></script>
+</body>
+</html>
